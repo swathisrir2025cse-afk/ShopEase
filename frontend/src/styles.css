@@ -1,0 +1,329 @@
+/* General */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+}
+
+
+/* Navbar */
+
+nav {
+    background-color: #2c3e50;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+nav h2 {
+    color: white;
+    margin: 0;
+}
+
+
+nav div {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+
+.logout-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
+
+
+/* Container */
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:30px;
+    color:#2c3e50;
+}
+
+
+/* Search */
+
+.search-box{
+    width:300px;
+    padding:10px;
+    display:block;
+    margin:0 auto 30px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+
+/* Products */
+
+.product-grid{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.product-card{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-card h2{
+    margin-bottom:10px;
+}
+
+.product-card p{
+    margin:8px 0;
+}
+
+.btn{
+    width:100%;
+    margin-top:15px;
+    padding:10px;
+    background:#3498db;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#2980b9;
+}
+
+
+/* Forms */
+
+.form-container{
+    width:350px;
+    margin:60px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.form-container h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-container input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+/* Product Section */
+
+.product-grid{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+
+}
+
+
+.product-card{
+
+    background:white;
+    width:260px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    transition:0.3s;
+
+}
+
+
+.product-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+.product-card h2{
+
+    color:#2c3e50;
+
+}
+
+
+.product-card p{
+
+    margin:10px 0;
+
+}
+
+
+.btn{
+
+    width:100%;
+    padding:10px;
+    background:#3498db;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+
+}
+
+
+.btn:hover{
+
+    background:#2980b9;
+
+}
+
+
+.search-box{
+
+    display:block;
+    margin:20px auto;
+    width:300px;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+
+}
+/* Login and Register Forms */
+
+.form-container{
+
+    width:350px;
+    margin:60px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+.form-container h1{
+
+    text-align:center;
+    margin-bottom:25px;
+    color:#2c3e50;
+
+}
+
+
+.form-container input{
+
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:15px;
+
+}
+
+
+.form-container input:focus{
+
+    outline:none;
+    border-color:#3498db;
+
+}
+/* Product Details */
+
+.details-container{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+
+}
+
+.details-card{
+
+    width:500px;
+    background:white;
+    border-radius:12px;
+    padding:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+.details-card h1{
+
+    color:#2c3e50;
+    margin-bottom:15px;
+
+}
+
+.details-card h2{
+
+    color:#27ae60;
+    margin-bottom:20px;
+
+}
+
+.details-card p{
+
+    margin:12px 0;
+    line-height:1.6;
+
+}
+/* Footer */
+
+.footer{
+
+    margin-top:40px;
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+
+}
